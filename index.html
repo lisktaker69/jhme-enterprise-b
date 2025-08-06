@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>会社概要｜株式会社JHME Enterprise</title>
+<meta name="description" content="株式会社JHME Enterpriseの公式サイト。越境EC、輸出ロジスティクス、海外マーケット支援などを提供します。" />
+<link rel="alternate" hreflang="ja" href="https://example.com/index.html" />
+<link rel="alternate" hreflang="en" href="https://example.com/en/index.html" />
+<style>
+body {
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #222;
+}
+header {
+  position: relative;
+  background-image: url('https://images.unsplash.com/photo-1585586300380-315fd0a1a8e2?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+header h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0;
+  z-index: 2;
+  color: #ffffff;
+  text-transform: uppercase;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+.language-switcher {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  font-size: 0.9rem;
+  z-index: 3;
+  font-weight: bold;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+.language-switcher a {
+  color: #ffffff;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
+.language-switcher a:hover {
+  text-decoration: underline;
+}
+.company-name {
+  position: absolute;
+  bottom: 12px;
+  right: 20px;
+  font-size: 0.85rem;
+  color: #e0e0e0;
+  z-index: 3;
+  font-weight: 600;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  gap: 3rem;
+  line-height: 1.8;
+}
+section {
+  border-left: 5px solid #3498db;
+  padding-left: 1.5rem;
+  padding-bottom: 1.5rem;
+  animation: fadeIn 0.8s ease-in;
+  background: #fdfdfd;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+section h2 {
+  color: #1e2b40;
+  font-size: 1.9rem;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.5px;
+}
+section p, section ul {
+  margin: 0 0 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+section ul li {
+  margin-bottom: 0.75rem;
+  position: relative;
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
+section ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #3498db;
+}
+footer.footer {
+  text-align: center;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+  color: #777;
+  background-color: #f4f4f4;
+  margin-top: 4rem;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.section-image {
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  object-fit: cover;
+  max-height: 400px;
+}
+.section-content p {
+  margin-bottom: 0.8rem;
+}
+.section-nav {
+  position: sticky;
+  top: 0;
+  background-color: #ffffffee;
+  z-index: 1000;
+  padding: 1rem 0;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem auto;
+}
+.section-nav button {
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.section-nav button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  background-color: #2c80b4;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="language-switcher">
+    <a href="/en/index.html">EN</a>｜<a href="/index.html">JP</a>
+  </div>
+  <div class="company-name">JHME Enterprise Inc.</div>
+  <h1>Needs from person to person</h1>
+</header>
+<nav class="section-nav">
+  <button onclick="scrollToSection('about')">会社概要</button>
+  <button onclick="scrollToSection('services')">事業内容</button>
+  <button onclick="scrollToSection('partners')">主な取引先</button>
+  <button onclick="scrollToSection('philosophy')">経営理念・ビジョン</button>
+</nav>
+<main>
+  <section id="about">
+    <img src="https://images.unsplash.com/photo-1581091012184-5c1a2f26ba66?auto=format&fit=crop&w=1000&q=80" alt="オフィス外観" class="section-image"/>
+    <h2>会社概要</h2>
+    <div class="section-content">
+      <p><strong>株式会社 JHME Enterprise（JHME Enterprise Inc.）</strong></p>
+      <p>設立：令和7年8月</p>
+      <p>所在地：〒513-0814<br/>三重県鈴鹿市東玉垣町500番地の201</p>
+      <p>代表者：代表取締役　牧野 政典</p>
+      <p>電話番号：059-358-3858</p>
+      <p>資本金：50万円</p>
+    </div>
+  </section>
+  <section id="services">
+    <img src="https://images.unsplash.com/photo-1605902711622-cfb43c4437d3?auto=format&fit=crop&w=1000&q=80" alt="ビジネス取引" class="section-image"/>
+    <h2>事業内容</h2>
+    <ul>
+      <li>国内外市場に対応した商品の企画・調達・販売</li>
+      <li>信頼性の高い東南アジア向け輸出入支援</li>
+      <li>企業業務を効率化する専門的なアウトソーシングサービス</li>
+      <li>中古品の適正評価と販売・オークション支援</li>
+      <li>利便性を重視したオンラインストア運営</li>
+    </ul>
+  </section>
+  <section id="partners">
+    <img src="https://images.unsplash.com/photo-1588702547923-7093a6c3ba33?auto=format&fit=crop&w=1000&q=80" alt="取引先ネットワーク" class="section-image"/>
+    <h2>主な取引先</h2>
+    <div class="section-content">
+      <p>東南アジア（主にフィリピン）<br/>MS HIROKO JNET ONLINE SHOP</p>
+    </div>
+  </section>
+  <section id="philosophy">
+    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1000&q=80" alt="ビジョンを象徴する風景" class="section-image"/>
+    <h2>経営理念・ビジョン</h2>
+    <div class="section-content">
+      <p><strong>信頼される商品を、世界のお客様へ。</strong><br/>
+      <em>Delivering Trusted Products to Customers Worldwide</em></p>
+      <p>JHME Enterpriseは、お客様に安心してご購入いただける高品質な商品を、誠実な姿勢でご提供することを使命としています。</p>
+      <p>商品一つひとつに責任を持ち、価値あるものを正しく、そして丁寧に販売することにこだわり続けています。</p>
+      <p>国境を越えた取引の中でも、「選んでよかった」と思っていただける存在でありたいと考えています。</p>
+    </div>
+  </section>
+</main>
+<footer class="footer">© 2025 JHME Enterprise Inc. All rights reserved.</footer>
+<script>
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
